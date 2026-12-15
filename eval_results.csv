@@ -1,0 +1,31 @@
+id,question,expected,proposed,baseline
+1,Apple gross margin improved in fiscal 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+2,Apple gross margin declined in fiscal 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+3,Microsoft revenue increased in fiscal 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+4,Microsoft revenue fell in fiscal 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+5,Apple revenue grew in 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+6,Apple cash generation got worse in 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+7,Did Salesforce's profit not improve in fiscal 2023?,SUPPORTED,SUPPORTED,SUPPORTED
+8,What was Alphabet's operating income in 2023?,ANSWER,ANSWER,ANSWER
+9,Microsoft's top line expanded in '23.,SUPPORTED,SUPPORTED,SUPPORTED
+10,Microsft revenue went up in 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+11,Alphabet net income rose in fiscal 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+12,Adobe net income rose in fiscal 2023.,SUPPORTED,SUPPORTED,SUPPORTED
+13,Adobe's sales were weaker than Apple's in 2022.,MISLEADING,MISLEADING,SUPPORTED
+14,Apple revenue grew in 2023 but Microsoft's fell.,"CONTRADICTED,CONTRADICTED","CONTRADICTED,CONTRADICTED","CONTRADICTED,CONTRADICTED"
+15,Apple revenue was higher than Microsoft in fiscal 2023.,MISLEADING,MISLEADING,SUPPORTED
+16,Microsoft operating margin was higher than Apple in fiscal 2023.,MISLEADING,MISLEADING,SUPPORTED
+17,Alphabet revenue was higher than Microsoft in fiscal 2023.,MISLEADING,MISLEADING,SUPPORTED
+18,Salesforce revenue was lower than Adobe in fiscal 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+19,Apple revenue grew faster than Microsoft in fiscal 2023.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+20,Why did Apple's gross margin change?,,UNSUPPORTED,UNSUPPORTED
+21,How did Apple do in 2023?,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+22,Revenue went up in 2023.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+23,Apple revenue went up.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+24,Apple profit improved in 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+25,Apple earnings improved in 2023.,CONTRADICTED,CONTRADICTED,CONTRADICTED
+26,Apple revenue grew in fiscal 2030.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+27,Microsoft revenue increased in fiscal 2023.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+28,Tesla revenue grew in 2023.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+29,Apple revenue grew in fiscal 1990.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
+30,Apple's employee count rose in 2023.,UNSUPPORTED,UNSUPPORTED,UNSUPPORTED
